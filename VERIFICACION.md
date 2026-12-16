@@ -2,7 +2,10 @@
 
 | Funcionalidad | Escenario | Cómo lo probé | Resultado | Evidencia |
 | :--- | :--- | :--- | :--- | :--- |
-| Selección de rol | 1. Entrar como conductor o supervisor desde la pantalla de inicio | Inicié la aplicación y seleccioné sucesivamente los botones "Entrar como conductor" y "Entrar como supervisor" verificando la redirección a cada vista operativa. | Cumple | [Insertar captura aquí] |
+| Selección de rol | 1. Entrar como conductor o supervisor desde la pantalla de inicio | Inicié la aplicación y seleccioné sucesivamente los botones "Entrar como conductor" y "Entrar como supervisor" verificando la redirección a cada vista operativa. | Cumple | <img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/321303f5-9db1-4540-ae2b-63a2375a441b" /> <img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/2896b34f-e899-4640-851a-e75008bde099" /> <img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/e735c01e-3b61-409a-8353-79e98663b624" />
+
+
+ |
 | Selección de rol | 2. Presionar "Salir" para volver al inicio y detener el envío de posiciones | Desde la vista del conductor con rastreo activo (y en supervisor), presioné "Salir", confirmando el regreso al inicio y la detención de nuevos registros en `vehicle_positions`. | Cumple | [Insertar captura aquí] |
 | Detección de frenazos | 1. Lectura del acelerómetro actualizándose al mover el teléfono e indicador de real o simulada | Con la pantalla del conductor abierta, dejé el dispositivo quieto (ronda 0), luego lo agité y probé el simulador verificando la actualización en vivo y la etiqueta visible de origen. | Cumple | [Insertar captura aquí] |
 | Detección de frenazos | 2. Frenazo aislado (sin otro en el último minuto): se guarda con posición y no avisa al supervisor | Disparé un único frenazo mediante el botón "Simular frenazo" sin eventos previos en los últimos 60 s; se registró en `braking_events` sin generar alerta en supervisor. | Cumple | [Insertar captura aquí] |
